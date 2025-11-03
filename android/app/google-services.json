@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "21237640063",
+    "project_id": "wislite-7e4ad",
+    "storage_bucket": "wislite-7e4ad.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:21237640063:android:66dfa928764bc159ed484a",
+        "android_client_info": {
+          "package_name": "com.example.wislite"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "21237640063-pdu3un2fm8mc0ipo63cr2h8d5f2bh0ad.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.wislite",
+            "certificate_hash": "4e762b07f5d3d69bd390e5a55dd03d03c463636c"
+          }
+        },
+        {
+          "client_id": "21237640063-khh1j1oqaifpkqllf4gt148opqjobnr5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBMvjIgBqY0fm9anVWjzVJFVuF2Ig3d4F4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "21237640063-khh1j1oqaifpkqllf4gt148opqjobnr5.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "21237640063-18716vahiuobg2en31a810lk4ao91guu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.wislite"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
